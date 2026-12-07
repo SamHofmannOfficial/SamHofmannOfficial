@@ -12,7 +12,7 @@ When OpenAI, Anthropic, Google or another provider shuts a model down, apps that
 - **Jan 14, 2027:** OpenAI retires its GPT-4o and GPT-4.1 snapshots
 - **Jan 22, 2027:** Anthropic retires `claude-opus-4-5`
 
-**Need it done in your own code?** I'll move one repo to the replacement model, handle the parts that change (sampling settings, reasoning, tool calls, reading the response), and open a PR your team can review and test. From $400 for one repo, paid after you've reviewed it. Email [your email].
+**Need it done in your own code?** I'll move one repo to the replacement model, handle the parts that change (sampling settings, reasoning, tool calls, reading the response), and open a PR your team can review and test. From $400 for one repo, paid after you've reviewed it. Email: Samhof10@gmail.com .
 
 **Recent merged fixes**
 
